@@ -1,0 +1,9 @@
+{
+	"name": "com.node.open_local",
+	"description": "Open local link by clicking it",
+	"path": "host.bat",
+	"type": "stdio",
+	"allowed_origins": [
+		"chrome-extension://fnkknmpcmjndmgjejebjbhpkljnikmfp/"
+	]
+}
